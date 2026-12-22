@@ -23,5 +23,8 @@ Paste a news snippet, drop in an article URL, or give it both. The backend proce
 Clone the repo and install dependencies for both parts:
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/ai-news-checker.git
-cd ai-news-checker
+TO CLONE THIS REPO ⬇️⬇️
+git clone https://github.com/sudip-codes18/ai-news-checker.git
+
+
+**If you like this then don't forget to give it a star⭐**
